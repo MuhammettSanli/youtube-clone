@@ -1,0 +1,117 @@
+
+  .thumbnail{
+    /*    width: 300px;   /* resmin genişliğini ayarlamak yeterli yükseklik kendiliğinden ayarlanır */
+
+     /*   height: 300px; 
+      object-fit: cover;  /* Resmin kutuya tam oturmasını sağlar, gerekirse kırpar. 
+      object-position: center; /* Resmin kutu içinde ortalanmasını sağlar.
+      border: 2px solid red;  
+       */
+       width: 100%;;
+    }
+
+
+  .video-title{
+    margin-top: 0px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+
+
+  }  
+
+  .video-preview{
+    vertical-align: top;    /* video önizleme kutularının üst üste gelmesini engeller ve hizalanmalarını sağlar. Boşlukları ortadan kaldırır. */
+    margin-right: 15px;
+ 
+  }
+
+
+
+.profile-picture{
+  width: 36px;
+  border-radius: 50px;
+}
+
+.thumbnail-row{
+  margin-bottom: 12px;
+  position: relative;
+
+}
+
+.video-time{
+  position: absolute;
+  background-color: black;
+  color: white;
+  bottom: 10px ;
+  right: 4px;
+  font-family: Roboto, Arial;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px;
+  border-radius: 2px;
+}
+
+.video-author,.video-stats{
+  color: rgb(96, 96, 96);
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.video-info-grid{
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+
+.video-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 2px;
+  row-gap: 40px;
+}
+
+@media (max-width: 768px) {
+  /* Bu blok içindeki kodlar, sadece ekran genişliği 
+     768 piksel veya daha küçükse çalışır. */
+
+  .video-grid{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 769px) and (min-width: 999px)  {
+  /* Bu blok içindeki kodlar, sadece ekran genişliği 
+     768 piksel veya daha küçükse çalışır. */
+
+  .video-grid{
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+
+@media (min-width: 1000px) {
+    .video-grid{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  
+}
+
+/* 
+  Responsive Design (Duyarlı Tasarım)
+    Bir web sitesinin ekran boyutuna, platformuna ve yönüne (yatay/dikey) göre kendini otomatik olarak ayarlamasıdır.
+    Kısacası; sitenizin masaüstü bilgisayarda, tablette ve akıllı telefonda farklı görünmesine rağmen aynı kod altyapısını kullanmasıdır. 
+    Kullanıcı siteye hangi cihazdan girerse girsin, içerik o ekranın genişliğine göre "akar" ve en uygun şekle bürünür.
+  
+  Media  Query
+    Media Query, web sitenizin farklı ekran boyutlarına (telefon, tablet, masaüstü) veya cihaz özelliklerine 
+    (ekran çözünürlüğü, karanlık mod vb.) göre farklı CSS kuralları uygulamasını sağlayan bir CSS tekniğidir.
+
+    Modern "Responsive" (Duyarlı) tasarımın temel taşıdır. Media query'ler sayesinde aynı HTML yapısını bozmadan, 
+    sadece CSS ile sitenizin görünümünü cihazdan cihaza değiştirebilirsiniz.
+
+
+
+
+*/
+
